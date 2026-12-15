@@ -5,7 +5,7 @@ import { buildResumePrompt, resumeAnalysisSystemPrompt } from "@/lib/prompts";
 import { analysisSchema } from "@/lib/validation";
 import type { AnalysisResult } from "@/types/resume";
 
-const groqModel = "llama-3.3-70b-versatile";
+const groqModel = "openai/gpt-oss-120b";
 
 export const groq = new OpenAI({
   apiKey: process.env.GROQ_API_KEY,
